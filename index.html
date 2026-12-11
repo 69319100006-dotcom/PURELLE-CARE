@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PURELLE CARE | ผลิตภัณฑ์ดูแลผิวและผิวกาย</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#home" class="brand-link" aria-label="PURELLE CARE หน้าแรก">
+        <img src="images/logo.png" alt="โลโก้ PURELLE CARE" class="brand-logo" />
+        <span class="brand-text">PURELLE CARE</span>
+      </a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="เปิดหรือปิดเมนูนำทาง"
+        aria-expanded="false"
+        aria-controls="primaryNav"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="เมนูหลัก">
+        <ul class="nav-list">
+          <li>
+            <a href="#home" class="nav-link active">
+              <img src="images/icon-home.png" alt="" class="nav-icon" />
+              <span>หน้าแรก</span>
+            </a>
+          </li>
+          <li>
+            <a href="#features" class="nav-link">
+              <img src="images/icon-features.png" alt="" class="nav-icon" />
+              <span>จุดเด่น</span>
+            </a>
+          </li>
+          <li>
+            <a href="#products" class="nav-link">
+              <img src="images/icon-products.png" alt="" class="nav-icon" />
+              <span>สินค้า</span>
+            </a>
+          </li>
+          <li>
+            <a href="#promotion" class="nav-link">
+              <img src="images/icon-promotion.png" alt="" class="nav-icon" />
+              <span>โปรโมชั่น</span>
+            </a>
+          </li>
+          <li>
+            <a href="#contact" class="nav-link">
+              <img src="images/icon-contact.png" alt="" class="nav-icon" />
+              <span>ติดต่อเรา</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section" id="home" aria-labelledby="heroHeading">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-badge">DAILY BODY CARE FOR AGES 18–35</span>
+          <h1 id="heroHeading" class="hero-title">PURELLE CARE</h1>
+          <p class="hero-subtitle">
+            ผลิตภัณฑ์ทำความสะอาดผิวกาย กลิ่นสดชื่น ใช้งานง่าย เหมาะกับการดูแลผิวทุกวัน
+          </p>
+          <p class="hero-desc">
+            ออกแบบมาเพื่อวัยรุ่นตอนปลายและวัยทำงานที่ใส่ใจความสะอาดและฟีลลิ่งสบายผิวในทุกเช้า-เย็น ให้การอาบน้ำเป็นช่วงเวลาผ่อนคลายที่สดชื่นและไม่ยุ่งยาก
+          </p>
+          <div class="hero-actions">
+            <a href="#products" class="btn btn-primary">ดูสินค้าแนะนำ</a>
+            <a href="#promotion" class="btn btn-secondary">ดูโปรโมชั่นแพ็กคู่ 299 บาท</a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="banner-frame">
+            <img
+              src="images/banner.jpg"
+              alt="แบนเนอร์ผลิตภัณฑ์ทำความสะอาดผิวกาย PURELLE CARE"
+              class="banner-img"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section section-pad" id="features" aria-labelledby="featuresHeading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-title-group">
+            <img src="images/icon-features.png" alt="" class="section-icon" />
+            <h2 id="featuresHeading" class="section-title">จุดเด่นของ PURELLE CARE</h2>
+          </div>
+          <p class="section-lead">
+            ตอบโจทย์ไลฟ์สไตล์คนรุ่นใหม่ที่ต้องการความสะอาดสดชื่นควบคู่กับความอ่อนโยนในชีวิตประจำวัน
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon-wrap">
+              <img src="images/icon-promotion.png" alt="" class="feature-img" />
+            </div>
+            <h3 class="feature-title">กลิ่นหอมสดชื่น</h3>
+            <p class="feature-text">
+              มอบความรู้สึกโปร่งสบายและสดชื่นหลังอาบน้ำ ช่วยรีเฟรชผิวหลังเรียนหรือทำงานตลอดวัน
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon-wrap">
+              <img src="images/icon-products.png" alt="" class="feature-img" />
+            </div>
+            <h3 class="feature-title">เนื้อสัมผัสทำความสะอาดง่าย</h3>
+            <p class="feature-text">
+              เนื้อผลิตภัณฑ์ลูบไล้ง่าย ล้างออกสะดวก ไม่ทิ้งความรู้สึกเหนอะหนะ ให้ผิวรู้สึกสะอาดเบาสบาย
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon-wrap">
+              <img src="feature-img-wrap" src="images/icon-home.png" alt="" class="feature-img" />
+            </div>
+            <h3 class="feature-title">เหมาะกับการใช้ประจำวัน</h3>
+            <p class="feature-text">
+              ใช้งานคล่องตัวทุกวัน เหมาะสำหรับผู้ที่ใส่ใจความสะอาดและการดูแลผิวกายเป็นประจำ
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section section-pad" id="products" aria-labelledby="productsHeading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-title-group">
+            <img src="images/icon-products.png" alt="" class="section-icon" />
+            <h2 id="productsHeading" class="section-title">ผลิตภัณฑ์ดูแลผิวกาย</h2>
+          </div>
+          <p class="section-lead">
+            เลือกสูตรที่ใช่สำหรับกิจวัตรการดูแลผิวประจำวัน ขนาด 250 ml ใช้งานสะดวก
+          </p>
+        </div>
+
+        <div class="products-grid">
+          <!-- Product 01 -->
+          <article class="product-card">
+            <div class="product-image-box">
+              <img
+                src="images/product-01.jpg"
+                alt="Citrus Fresh Body Wash 250 ml ราคา 159 บาท"
+                class="product-img"
+              />
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span class="product-tag">สูตรซิตรัสสดชื่น</span>
+                <span class="product-size">250 ml</span>
+              </div>
+              <h3 class="product-title">Citrus Fresh Body Wash</h3>
+              <p class="product-desc">
+                ผลิตภัณฑ์ทำความสะอาดผิวกาย กลิ่นหอมสดชื่นตระกูลส้ม ใช้งานง่าย เหมาะกับการดูแลผิวทุกวัน
+              </p>
+              <div class="product-footer">
+                <p class="product-price">159 บาท</p>
+                <button
+                  type="button"
+                  class="btn btn-product select-product-btn"
+                  data-item="Citrus Fresh Body Wash (250 ml)"
+                  data-price="159 บาท"
+                >
+                  เลือกสินค้านี้
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 02 -->
+          <article class="product-card">
+            <div class="product-image-box">
+              <img
+                src="images/product-02.jpg"
+                alt="Aloe Calm Body Wash 250 ml ราคา 169 บาท"
+                class="product-img"
+              />
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span class="product-tag">สูตรอโลเวร่าผ่อนคลาย</span>
+                <span class="product-size">250 ml</span>
+              </div>
+              <h3 class="product-title">Aloe Calm Body Wash</h3>
+              <p class="product-desc">
+                ผลิตภัณฑ์ทำความสะอาดผิวกาย กลิ่นสดชื่น ใช้งานง่าย เหมาะกับการดูแลผิวทุกวัน สั่งซื้อได้แล้ววันนี้
+              </p>
+              <div class="product-footer">
+                <p class="product-price">169 บาท</p>
+                <button
+                  type="button"
+                  class="btn btn-product select-product-btn"
+                  data-item="Aloe Calm Body Wash (250 ml)"
+                  data-price="169 บาท"
+                >
+                  เลือกสินค้านี้
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Promotion Section -->
+    <section class="promotion-section section-pad" id="promotion" aria-labelledby="promotionHeading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-title-group">
+            <img src="images/icon-promotion.png" alt="" class="section-icon" />
+            <h2 id="promotionHeading" class="section-title">โปรโมชั่นพิเศษ</h2>
+          </div>
+          <p class="section-lead">
+            เติมความสดชื่นให้ผิวกายได้คุ้มค่ากว่าเดิมกับเซตโปรโมชั่นสำหรับคนรักความสะอาด
+          </p>
+        </div>
+
+        <div class="promo-card">
+          <div class="promo-media">
+            <img
+              src="images/promotion.png"
+              alt="โปรโมชั่นครีมอาบน้ำกลิ่นผลไม้ตระกูลส้ม ซื้อผลิตภัณฑ์ 2 ขวด ราคาแพ็กคู่ 299 บาท"
+              class="promo-img"
+            />
+          </div>
+
+          <div class="promo-details">
+            <span class="promo-badge">PROMOTION SET</span>
+            <h3 class="promo-title">ครีมอาบน้ำกลิ่นผลไม้ตระกูลส้ม</h3>
+            <p class="promo-subtitle">ซื้อผลิตภัณฑ์ 2 ขวด ราคาแพ็กคู่สุดคุ้ม</p>
+            <div class="promo-price-box">
+              <span class="promo-price-label">ราคาแพ็กคู่</span>
+              <strong class="promo-price-value">299 บาท</strong>
+            </div>
+            <p class="promo-note">
+              เหมาะสำหรับมีติดห้องน้ำไว้ใช้ต่อเนื่อง หรือแบ่งใช้กับคนรู้ใจในทุกวัน
+            </p>
+            <button
+              type="button"
+              class="btn btn-primary select-product-btn"
+              data-item="แพ็กคู่ครีมอาบน้ำกลิ่นผลไม้ตระกูลส้ม (2 ขวด)"
+              data-price="299 บาท"
+            >
+              รับสิทธิ์โปรโมชั่น 299 บาท
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="footer-logo-link">
+          <img src="images/logo.png" alt="โลโก้ PURELLE CARE" class="footer-logo" />
+          <span class="footer-brand-name">PURELLE CARE</span>
+        </a>
+        <p class="footer-about">
+          ผลิตภัณฑ์ดูแลผิวและผิวกาย สำหรับวัยรุ่นตอนปลายและวัยทำงาน อายุ 18–35 ปี กลิ่นหอมสดชื่น เนื้อสัมผัสทำความสะอาดง่าย เหมาะกับการใช้ประจำวัน
+        </p>
+      </div>
+
+      <div class="footer-nav-col">
+        <h3 class="footer-heading">เมนูลัด</h3>
+        <ul class="footer-links">
+          <li><a href="#home">หน้าแรก</a></li>
+          <li><a href="#features">จุดเด่น</a></li>
+          <li><a href="#products">สินค้า</a></li>
+          <li><a href="#promotion">โปรโมชั่น</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact-col">
+        <h3 class="footer-heading">ติดต่อ PURELLE CARE</h3>
+        <div class="footer-contact-row">
+          <img src="images/icon-contact.png" alt="" class="footer-contact-icon" />
+          <div>
+            <p class="footer-contact-text">ช่องทางสั่งซื้อและสอบถามข้อมูลผลิตภัณฑ์</p>
+            <p class="footer-contact-sub">พร้อมดูแลทุกวัน • ตอบกลับไว</p>
+          </div>
+        </div>
+        <button type="button" class="btn btn-light-outline" id="openInquiryBtn">
+          สอบถาม / สั่งซื้อสินค้า
+        </button>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© <span id="currentYear">2026</span> PURELLE CARE. สงวนลิขสิทธิ์.</p>
+        <a href="#home" class="back-to-top">กลับสู่ด้านบน ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Order / Inquiry Modal -->
+  <div class="modal-backdrop" id="orderModal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="closeModalBtn" aria-label="ปิดหน้าต่าง">
+        ×
+      </button>
+      <span class="modal-tag">PURELLE CARE ORDER</span>
+      <h3 id="modalTitle" class="modal-title">สนใจสั่งซื้อ / สอบถามผลิตภัณฑ์</h3>
+      <p class="modal-desc">กรอกข้อมูลเบื้องต้นเพื่อให้ทีมงาน PURELLE CARE ติดต่อกลับ</p>
+
+      <form id="orderForm" class="modal-form">
+        <div class="form-group">
+          <label for="selectedItemInput">รายการที่เลือก</label>
+          <input
+            type="text"
+            id="selectedItemInput"
+            name="selectedItem"
+            value="Citrus Fresh Body Wash (250 ml) - 159 บาท"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="customerNameInput">ชื่อผู้ติดต่อ</label>
+          <input
+            type="text"
+            id="customerNameInput"
+            name="customerName"
+            placeholder="ระบุชื่อของคุณ"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="customerContactInput">เบอร์โทร / Line / อีเมล</label>
+          <input
+            type="text"
+            id="customerContactInput"
+            name="customerContact"
+            placeholder="เช่น 08x-xxx-xxxx หรือ ID Line"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="customerNoteInput">ข้อความเพิ่มเติม (ถ้ามี)</label>
+          <textarea
+            id="customerNoteInput"
+            name="customerNote"
+            rows="3"
+            placeholder="จำนวนที่ต้องการ หรือคำถามเพิ่มเติม"
+          ></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">ยืนยันส่งข้อมูล</button>
+      </form>
+
+      <div class="modal-success" id="modalSuccess" hidden>
+        <h4>บันทึกข้อมูลเรียบร้อยแล้ว</h4>
+        <p id="successSummary"></p>
+        <button type="button" class="btn btn-secondary" id="doneModalBtn">ปิดหน้าต่าง</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
